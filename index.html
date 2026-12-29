@@ -17,7 +17,7 @@
   <main>
     <section class="hero">
       <h1>Small habits, better study</h1>
-      <p>One page, served over HTTPS through a CDN. Use your own page instead if you like; keep the files small.</p>
+      <p>One page, served over HTTPS through a CDN. Built and deployed privately on AWS for EdVyro Cloud Computing Task 1.</p>
     </section>
     <section class="tip" id="tip" aria-live="polite">
       <h2>Tip of the day</h2>
@@ -26,15 +26,15 @@
     <section class="how">
       <h2>How this site is hosted</h2>
       <ul>
-        <li><strong>Files are stored in:</strong> <span class="fill">the service that holds the files</span></li>
-        <li><strong>CDN and HTTPS:</strong> <span class="fill">the CDN that serves them and where the certificate comes from</span></li>
-        <li><strong>Region:</strong> <span class="fill">the region you chose, and why</span></li>
-        <li><strong>Cost so far:</strong> <span class="fill">what your billing page shows</span></li>
+        <li><strong>Files are stored in:</strong> Amazon S3 (private bucket with Block All Public Access enabled, accessed only via CloudFront OAC)</li>
+        <li><strong>CDN and HTTPS:</strong> Amazon CloudFront (default CloudFront HTTPS certificate, redirecting HTTP to HTTPS)</li>
+        <li><strong>Region:</strong> ap-south-1 (Asia Pacific - Mumbai), chosen for lower latency to users in India</li>
+        <li><strong>Cost so far:</strong> $0.00 (within AWS Free Plan credits, protected by a $1.00 Zero-Spend Budget alert)</li>
       </ul>
     </section>
   </main>
   <footer>
-    <p>Built for an EdVyro cloud task. Updated <span id="year">2026</span>.</p>
+    <p>Built by Shubham for an EdVyro cloud task. Updated <span id="year">2026</span>.</p>
   </footer>
 </body>
 </html>
