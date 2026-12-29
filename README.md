@@ -1,0 +1,1 @@
+# edvyro-cloud-task-1-static-website
